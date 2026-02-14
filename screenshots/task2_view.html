@@ -1,0 +1,27 @@
+<!doctype html><html><meta charset='utf-8'><style>body{font-family:monospace;margin:20px}pre{background:#f5f5f5;padding:12px;border-radius:8px}h2{margin-bottom:6px}</style><body>
+<h2>task2_odd_numbers.py (окно редактирования)</h2>
+<pre>"""Задание 2.
+Даны целые a и b (a &lt;= b). Вывести все нечётные числа от a до b включительно.
+"""
+
+a = int(input("Введите a: "))
+b = int(input("Введите b: "))
+
+if a &gt; b:
+    print("Ошибка: должно выполняться условие a &lt;= b")
+else:
+    print("Нечётные числа на отрезке:")
+    for num in range(a, b + 1):
+        if num % 2 != 0:
+            print(num)</pre>
+<h2>Результат выполнения</h2>
+<pre>$ python3 task2_odd_numbers.py
+Введите a: 3
+Введите b: 12
+Нечётные числа на отрезке:
+3
+5
+7
+9
+11</pre>
+</body></html>

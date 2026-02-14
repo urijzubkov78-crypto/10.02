@@ -1,0 +1,26 @@
+<!doctype html><html><meta charset='utf-8'><style>body{font-family:monospace;margin:20px}pre{background:#f5f5f5;padding:12px;border-radius:8px}h2{margin-bottom:6px}</style><body>
+<h2>task3_sum_digits_lt5.py (окно редактирования)</h2>
+<pre>"""Задание 3.
+Найти в натуральном числе n сумму цифр, которые меньше 5.
+"""
+
+n = int(input("Введите натуральное число n: "))
+
+if n &lt;= 0:
+    print("Ошибка: n должно быть натуральным числом")
+else:
+    total = 0
+    temp = n
+
+    while temp &gt; 0:
+        digit = temp % 10
+        if digit &lt; 5:
+            total += digit
+        temp //= 10
+
+    print(f"Сумма цифр числа {n}, которые меньше 5: {total}")</pre>
+<h2>Результат выполнения</h2>
+<pre>$ python3 task3_sum_digits_lt5.py
+Введите натуральное число n: 90817234
+Сумма цифр числа 90817234, которые меньше 5: 10</pre>
+</body></html>
